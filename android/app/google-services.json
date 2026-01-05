@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "315752698742",
+    "project_id": "authlogin-b6fd6",
+    "storage_bucket": "authlogin-b6fd6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:315752698742:android:16e34ff5e86b092fd4a057",
+        "android_client_info": {
+          "package_name": "com.example.connect_firebase_with_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIAkJ95z3oQDGTkI6jgG3BfagJI0pWln4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
